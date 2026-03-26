@@ -1,0 +1,27 @@
+.commentary {
+  min-height: 48px;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  border: 1px solid #334155;
+  border-left: 4px solid #fbbf24;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-style: italic;
+  color: #fde68a;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.commentary:empty,
+.commentary:not(:has(*)):not(:not(:empty)) {
+  border-left-color: #334155;
+  background: transparent;
+  border-color: transparent;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
